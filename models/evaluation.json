@@ -1,0 +1,30 @@
+{
+  "source_rows": 1275,
+  "train_rows": 1020,
+  "test_rows": 255,
+  "selected_model": "random_forest",
+  "cross_validation": {
+    "median": {
+      "mae_mean_eur": 527.7921176470588,
+      "mae_std_eur": 46.8708064093473,
+      "r2_mean": -0.061322468818362584
+    },
+    "random_forest": {
+      "mae_mean_eur": 191.84390187869573,
+      "mae_std_eur": 17.367531026533637,
+      "r2_mean": 0.8039019446076072
+    },
+    "extra_trees": {
+      "mae_mean_eur": 202.68995567818652,
+      "mae_std_eur": 21.20026109593174,
+      "r2_mean": 0.7681765400531264
+    }
+  },
+  "holdout": {
+    "mae_eur": 180.97247421653762,
+    "rmse_eur": 274.96361490594705,
+    "r2": 0.8476747793994476
+  },
+  "dataset_url": "https://github.com/arigourumsah/Laptop_Price_Prediction/blob/main/data/raw/laptop_price.csv",
+  "note": "Illustrative historical catalog estimate, not a current market quote."
+}
